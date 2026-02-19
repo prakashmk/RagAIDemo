@@ -1,0 +1,33 @@
+Introduction to Java Programming
+
+Java is a high-level, object-oriented programming language developed by Sun Microsystems in 1995. It is designed to be platform-independent, meaning that code written in Java can run on any system that has a Java Virtual Machine (JVM).
+
+Key Features of Java:
+1. Object-Oriented – Java uses classes and objects to structure programs.
+2. Platform Independence – "Write once, run anywhere" through the JVM.
+3. Robust and Secure – Strong memory management and built-in security features.
+4. Multithreading – Supports concurrent execution of tasks.
+5. Rich API – Provides libraries for networking, data structures, GUI, and more.
+
+Basic Concepts:
+- Classes and Objects: A class defines a blueprint, and objects are instances of classes.
+- Variables: Used to store data values. Types include int, double, boolean, and String.
+- Methods: Functions defined inside classes to perform actions.
+- Control Structures: if-else, switch, loops (for, while, do-while).
+- Exception Handling: try-catch blocks to handle runtime errors.
+
+Example Program:
+public class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello, Java!");
+    }
+}
+
+Applications of Java:
+- Web Applications: Java powers enterprise systems using Spring Boot and Jakarta EE.
+- Mobile Development: Android apps are built using Java or Kotlin.
+- Backend Systems: Java is widely used for microservices and cloud-native applications.
+- Scientific Computing: Java libraries support simulations and data analysis.
+
+Conclusion:
+Java remains one of the most popular programming languages in the world. Its versatility, reliability, and strong community support make it a cornerstone of modern software development.
